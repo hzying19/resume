@@ -10,7 +10,7 @@ Enterprise platforms, middleware and distributed systems; hands-on AWS through p
 
 ## Highlights
 
-- **Distributed HTTP forwarding gateway (Netty)** — main developer: custom protocol, region-based clustering, reliable redelivery, off-heap memory leak fix, monitoring console.
+- **Distributed HTTP forwarding gateway (Netty)** — main developer: custom protocol, region-based clustering, reliable redelivery, off-heap memory leak fix, monitoring console. In production: 4,000+ agents across 10+ provinces, 30M+ requests per day.
 - **Invoice data-processing system** — about 200M records per month; Kafka fan-out and horizontal scaling on Kubernetes (18 pods in production).
 - **Platform components** — configuration center built on Apollo Config (used in about 3 provinces), workflow orchestration engine, risk-metric calculation engine.
 - **Performance** — found bottlenecks with Arthas flame graphs and raised overall QPS by 30%+.
